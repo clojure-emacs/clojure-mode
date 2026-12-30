@@ -31,6 +31,22 @@
   (it "should not be nil"
     (expect clojure-mode-version)))
 
+(describe "auto-mode-alist"
+  (it "should open the source files of the Clojure dialects in their modes"
+    (dolist (entry '(("core.clj" . clojure-mode)
+                     ("core.cljr" . clojure-mode)
+                     ("core.cljs" . clojurescript-mode)
+                     ("core.cljc" . clojurec-mode)
+                     ("core.cljd" . clojuredart-mode)))
+      (expect (assoc-default (car entry) auto-mode-alist #'string-match-p)
+              :to-be (cdr entry)))))
+
+(describe "clojure--check-wrong-major-mode"
+  (it "should expect clojure-mode in a ClojureCLR source file"
+    (expect (assoc-default "/src/demo/core.cljr" clojure--extension-mode-alist
+                           #'string-match-p)
+            :to-be 'clojure-mode)))
+
 (defvar clojure-cache-project)
 
 (let ((project-dir "/home/user/projects/my-project/")

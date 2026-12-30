@@ -6,6 +6,10 @@
 
 ## master (unreleased)
 
+### New features
+
+* [#717](https://github.com/clojure-emacs/clojure-mode/pull/717): Open ClojureCLR's `.cljr` source files in `clojure-mode`.
+
 ## 5.24.0 (2026-11-07)
 
 ### New features

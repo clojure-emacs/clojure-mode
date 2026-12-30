@@ -716,6 +716,7 @@ replacement for `cljr-expand-let`."
     ("\\.jank\\'"  . jank-mode)
     ("\\.joke\\'"  . joker-mode)
     ("\\.edn\\'"   . edn-mode)
+    ("\\.cljr\\'"  . clojure-mode)
     ;; .clj must be last since its regex also matches .cljs, .cljc, .cljd
     ("\\.clj\\'"   . clojure-mode))
   "Alist mapping file-name regexes to their expected Clojure major mode.
@@ -4273,7 +4274,7 @@ indentation appropriate for data structures rather than code.
 ;;;###autoload
 (progn
   (add-to-list 'auto-mode-alist
-               '("\\.\\(clj\\|dtm\\|lpy\\)\\'" . clojure-mode))
+               '("\\.\\(clj\\|cljr\\|dtm\\|lpy\\)\\'" . clojure-mode))
   (add-to-list 'auto-mode-alist '("\\.edn\\'" . edn-mode))
   (add-to-list 'auto-mode-alist '("\\.cljc\\'" . clojurec-mode))
   (add-to-list 'auto-mode-alist '("\\.cljs\\'" . clojurescript-mode))
