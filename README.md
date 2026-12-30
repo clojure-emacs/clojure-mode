@@ -52,7 +52,7 @@ If the installation doesn't work try refreshing the package list:
 
 The `clojure-mode` package actually bundles together several major modes:
 
-- `clojure-mode` is a major mode for editing Clojure code
+- `clojure-mode` is a major mode for editing Clojure code (ClojureCLR's `.cljr` source files included)
 - `clojurescript-mode` is a major mode for editing ClojureScript code
 - `clojurec-mode` is a major mode for editing `.cljc` source files
 - `clojuredart-mode` is a major mode for editing ClojureDart `.cljd` source files
